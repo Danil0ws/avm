@@ -1,20 +1,60 @@
 {
-  "generated_at": "2026-12-04T18:10:21.806808Z",
+  "generated_at": "2026-12-05T00:19:47.422858Z",
   "schema_version": 1,
   "tools": {
     "dotnet": {
-      "generated_at": "2026-12-04T18:08:08.612688Z",
+      "generated_at": "2026-12-05T00:16:59.844980Z",
       "schema_version": 1,
       "source": "dotnet.microsoft.com",
       "tool": "dotnet",
       "versions": []
     },
     "flutter": {
-      "generated_at": "2026-12-04T18:08:05.216767Z",
+      "generated_at": "2026-12-05T00:16:54.318327Z",
       "schema_version": 1,
       "source": "storage.googleapis.com/flutter_infra_release",
       "tool": "flutter",
       "versions": [
+        {
+          "artifacts": [
+            {
+              "arch": "x64",
+              "archive_type": "tar.xz",
+              "os": "linux",
+              "sha256": "7a625ddf6a3370342e36e9a8b81092150f02455457ba81a17286e1ad0fd71462",
+              "size_bytes": null,
+              "url": "https://storage.googleapis.com/flutter_infra_release/releasesstable/linux/flutter_linux_3.50.2-stable.tar.xz"
+            },
+            {
+              "arch": "x64",
+              "archive_type": "zip",
+              "os": "macos",
+              "sha256": "8f88d13c530affd56b358f0ca81468e44c58c9ce74bfc5c1e691766a994227cb",
+              "size_bytes": null,
+              "url": "https://storage.googleapis.com/flutter_infra_release/releasesstable/macos/flutter_macos_3.50.2-stable.zip"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "zip",
+              "os": "macos",
+              "sha256": "b68ccf5b6632f71ab0c8c7071e9e5017880933a311c164a51c7d03719f7d9578",
+              "size_bytes": null,
+              "url": "https://storage.googleapis.com/flutter_infra_release/releasesstable/macos/flutter_macos_arm64_3.50.2-stable.zip"
+            },
+            {
+              "arch": "x64",
+              "archive_type": "zip",
+              "os": "windows",
+              "sha256": "66e36808bef44e7eea605e13cb18e809ff6529d4fbda8bb330a0a1e6603775e8",
+              "size_bytes": null,
+              "url": "https://storage.googleapis.com/flutter_infra_release/releasesstable/windows/flutter_windows_3.50.2-stable.zip"
+            }
+          ],
+          "distribution": "flutter",
+          "lts": false,
+          "release_date": "2026-12-05T00:07:12.852735Z",
+          "version": "3.50.2"
+        },
         {
           "artifacts": [
             {
@@ -7538,7 +7578,7 @@
       ]
     },
     "go": {
-      "generated_at": "2026-12-04T18:08:04.522141Z",
+      "generated_at": "2026-12-05T00:16:54.879027Z",
       "schema_version": 1,
       "source": "go.dev",
       "tool": "go",
@@ -18534,7 +18574,7 @@
       ]
     },
     "java": {
-      "generated_at": "2026-12-04T18:08:19.657834Z",
+      "generated_at": "2026-12-05T00:17:09.885494Z",
       "schema_version": 1,
       "source": "adoptium.net",
       "tool": "java",
@@ -22294,7 +22334,7 @@
       ]
     },
     "node": {
-      "generated_at": "2026-12-04T18:10:09.217399Z",
+      "generated_at": "2026-12-05T00:19:33.973608Z",
       "schema_version": 1,
       "source": "nodejs.org",
       "tool": "node",
@@ -53606,21 +53646,21 @@
       ]
     },
     "python": {
-      "generated_at": "2026-12-04T18:08:07.384275Z",
+      "generated_at": "2026-12-05T00:16:54.072388Z",
       "schema_version": 1,
       "source": "python.org",
       "tool": "python",
       "versions": []
     },
     "ruby": {
-      "generated_at": "2026-12-04T18:08:04.516532Z",
+      "generated_at": "2026-12-05T00:16:56.111051Z",
       "schema_version": 1,
       "source": "cache.ruby-lang.org",
       "tool": "ruby",
       "versions": []
     },
     "rust": {
-      "generated_at": "2026-12-04T18:08:04.648566Z",
+      "generated_at": "2026-12-05T00:16:56.365452Z",
       "schema_version": 1,
       "source": "static.rust-lang.org",
       "tool": "rust",
