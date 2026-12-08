@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T12:11:51.544284Z",
+  "generated_at": "2026-12-08T18:10:46.221529Z",
   "schema_version": 1,
   "tools": {
     "dotnet": {
-      "generated_at": "2026-12-08T12:09:54.529181Z",
+      "generated_at": "2026-12-08T18:08:21.763789Z",
       "schema_version": 1,
       "source": "dotnet.microsoft.com",
       "tool": "dotnet",
       "versions": []
     },
     "flutter": {
-      "generated_at": "2026-12-08T12:10:10.042345Z",
+      "generated_at": "2026-12-08T18:08:21.979488Z",
       "schema_version": 1,
       "source": "storage.googleapis.com/flutter_infra_release",
       "tool": "flutter",
@@ -7578,11 +7578,58 @@
       ]
     },
     "go": {
-      "generated_at": "2026-12-08T12:09:52.848613Z",
+      "generated_at": "2026-12-08T18:08:21.858685Z",
       "schema_version": 1,
       "source": "go.dev",
       "tool": "go",
       "versions": [
+        {
+          "artifacts": [
+            {
+              "arch": "x64",
+              "archive_type": "tar.gz",
+              "os": "macos",
+              "sha256": "830cfc7aa9cac957f03908131bee2a0e0e5d5b22f1596e2b5dcdd8740e1ee597",
+              "url": "https://dl.google.com/go/go1.27.5.darwin-amd64.tar.gz"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "tar.gz",
+              "os": "macos",
+              "sha256": "fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0",
+              "url": "https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz"
+            },
+            {
+              "arch": "x64",
+              "archive_type": "tar.gz",
+              "os": "linux",
+              "sha256": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
+              "url": "https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "tar.gz",
+              "os": "linux",
+              "sha256": "6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb",
+              "url": "https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz"
+            },
+            {
+              "arch": "x64",
+              "archive_type": "zip",
+              "os": "windows",
+              "sha256": "d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1847",
+              "url": "https://dl.google.com/go/go1.27.5.windows-amd64.zip"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "zip",
+              "os": "windows",
+              "sha256": "b7e41817ec8dac63a69df507c489b0ea4d958e7fd14fd16e2cf3656b14abf2ef",
+              "url": "https://dl.google.com/go/go1.27.5.windows-arm64.zip"
+            }
+          ],
+          "version": "1.27.5"
+        },
         {
           "artifacts": [
             {
@@ -7817,6 +7864,53 @@
             }
           ],
           "version": "1.27.0"
+        },
+        {
+          "artifacts": [
+            {
+              "arch": "x64",
+              "archive_type": "tar.gz",
+              "os": "macos",
+              "sha256": "2fe7122cfcb50fd1e41e804402900c9ff142bd00aa9e4ffaa0de4f0340b0b5e6",
+              "url": "https://dl.google.com/go/go1.26.12.darwin-amd64.tar.gz"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "tar.gz",
+              "os": "macos",
+              "sha256": "8b4ad658d0e26c675a8ea1577dd19720e0abaa71d1b74745fb780e271889674d",
+              "url": "https://dl.google.com/go/go1.26.12.darwin-arm64.tar.gz"
+            },
+            {
+              "arch": "x64",
+              "archive_type": "tar.gz",
+              "os": "linux",
+              "sha256": "625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f",
+              "url": "https://dl.google.com/go/go1.26.12.linux-amd64.tar.gz"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "tar.gz",
+              "os": "linux",
+              "sha256": "f9d17b1a3568a74cf5ff519f43de64dd6b90460fb0fc875324b3df8aba991428",
+              "url": "https://dl.google.com/go/go1.26.12.linux-arm64.tar.gz"
+            },
+            {
+              "arch": "x64",
+              "archive_type": "zip",
+              "os": "windows",
+              "sha256": "9c7ccefaccc9865cc5493fb02f6eddc053d45acbc6e86f30ab6c400613d7fcf4",
+              "url": "https://dl.google.com/go/go1.26.12.windows-amd64.zip"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "zip",
+              "os": "windows",
+              "sha256": "c197d382c02a4f74f1d693fd055d8901d485457f8509c3ddd07a445635d86ef3",
+              "url": "https://dl.google.com/go/go1.26.12.windows-arm64.zip"
+            }
+          ],
+          "version": "1.26.12"
         },
         {
           "artifacts": [
@@ -18574,7 +18668,7 @@
       ]
     },
     "java": {
-      "generated_at": "2026-12-08T12:09:57.054431Z",
+      "generated_at": "2026-12-08T18:08:28.412224Z",
       "schema_version": 1,
       "source": "adoptium.net",
       "tool": "java",
@@ -22334,7 +22428,7 @@
       ]
     },
     "node": {
-      "generated_at": "2026-12-08T12:11:42.141010Z",
+      "generated_at": "2026-12-08T18:10:36.099209Z",
       "schema_version": 1,
       "source": "nodejs.org",
       "tool": "node",
@@ -53646,21 +53740,21 @@
       ]
     },
     "python": {
-      "generated_at": "2026-12-08T12:09:52.799802Z",
+      "generated_at": "2026-12-08T18:08:24.047647Z",
       "schema_version": 1,
       "source": "python.org",
       "tool": "python",
       "versions": []
     },
     "ruby": {
-      "generated_at": "2026-12-08T12:09:53.675383Z",
+      "generated_at": "2026-12-08T18:08:22.320715Z",
       "schema_version": 1,
       "source": "cache.ruby-lang.org",
       "tool": "ruby",
       "versions": []
     },
     "rust": {
-      "generated_at": "2026-12-08T12:09:57.111287Z",
+      "generated_at": "2026-12-08T18:08:31.654439Z",
       "schema_version": 1,
       "source": "static.rust-lang.org",
       "tool": "rust",
