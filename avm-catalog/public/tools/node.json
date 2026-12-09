@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:15:36.528871Z",
+  "generated_at": "2026-12-09T12:13:12.871164Z",
   "schema_version": 1,
   "source": "nodejs.org",
   "tool": "node",
@@ -195,6 +195,62 @@
       "distribution": null,
       "release_date": "2026-10-29",
       "version": "27.0.0-alpha.0.0.0"
+    },
+    {
+      "artifacts": [
+        {
+          "arch": "arm64",
+          "archive_type": "tar.xz",
+          "os": "linux",
+          "sha256": "9e5b85bcf94d014fa1790a3215f9d72974ad5832fa9f9b9459fa01d415fd30af",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-arm64.tar.xz"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "tar.xz",
+          "os": "linux",
+          "sha256": "8cca2e7a67e8e7d21ba7929638b18c5ad1c77a3229c1105b687dd1522b7c3fc6",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz"
+        },
+        {
+          "arch": "arm64",
+          "archive_type": "tar.gz",
+          "os": "macos",
+          "sha256": "6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "tar.gz",
+          "os": "macos",
+          "sha256": "4cb7bb2d4757f21159359588d340a77df31c6055af4948e0891de910474f7f06",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-x64.tar.gz"
+        },
+        {
+          "arch": "arm64",
+          "archive_type": "zip",
+          "os": "windows",
+          "sha256": "bc314197252db356d936f0e3d9c5e6f7fe3440769d1e34360994dae99cbdf32b",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-arm64.zip"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "zip",
+          "os": "windows",
+          "sha256": "879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip"
+        }
+      ],
+      "channel": "lts",
+      "distribution": null,
+      "release_date": "2026-12-07",
+      "version": "26.15.0"
     },
     {
       "artifacts": [
@@ -2211,6 +2267,62 @@
       "distribution": null,
       "release_date": "2025-10-15",
       "version": "25.0.0"
+    },
+    {
+      "artifacts": [
+        {
+          "arch": "arm64",
+          "archive_type": "tar.xz",
+          "os": "linux",
+          "sha256": "1d72b6c0f94bed300f455af7a57c373b1b899cf6768c51176b336a200db5de31",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.xz"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "tar.xz",
+          "os": "linux",
+          "sha256": "e18f625c59096773a08eabc889e41a9b44a265478ca3ad36441b66f8216dde17",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz"
+        },
+        {
+          "arch": "arm64",
+          "archive_type": "tar.gz",
+          "os": "macos",
+          "sha256": "a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "tar.gz",
+          "os": "macos",
+          "sha256": "584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz"
+        },
+        {
+          "arch": "arm64",
+          "archive_type": "zip",
+          "os": "windows",
+          "sha256": "e182bd1026a6811c5ef22d8380dcc0bbb78006f752ee911f830f9b418e0da22f",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-arm64.zip"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "zip",
+          "os": "windows",
+          "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip"
+        }
+      ],
+      "channel": "lts",
+      "distribution": null,
+      "release_date": "2026-12-07",
+      "version": "24.24.0"
     },
     {
       "artifacts": [
@@ -4899,6 +5011,62 @@
       "distribution": null,
       "release_date": "2024-10-16",
       "version": "23.0.0"
+    },
+    {
+      "artifacts": [
+        {
+          "arch": "arm64",
+          "archive_type": "tar.xz",
+          "os": "linux",
+          "sha256": "2c80687029b236cb3db838be270e061391b6cee0bf32ac9aa303a3f15c405152",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.xz"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "tar.xz",
+          "os": "linux",
+          "sha256": "d97f6cf3dcda8aac8401ffc168b0e6b6debb387a10816752e40e4bc88de33fa2",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.xz"
+        },
+        {
+          "arch": "arm64",
+          "archive_type": "tar.gz",
+          "os": "macos",
+          "sha256": "3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "tar.gz",
+          "os": "macos",
+          "sha256": "c31d8e8e0312aa534472f9bbc08745cc00df11ec32038a29a52c34a486478741",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-x64.tar.gz"
+        },
+        {
+          "arch": "arm64",
+          "archive_type": "zip",
+          "os": "windows",
+          "sha256": "05f458a6f16a9f035b1ee8e007416892b081fc3e3ce89f8f60feba99a8efae61",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-win-arm64.zip"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "zip",
+          "os": "windows",
+          "sha256": "4263b6f719b291ceec663d4416100e745429f3981e76eb97d362409e635e3366",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-win-x64.zip"
+        }
+      ],
+      "channel": "lts",
+      "distribution": null,
+      "release_date": "2026-12-07",
+      "version": "22.24.0"
     },
     {
       "artifacts": [
