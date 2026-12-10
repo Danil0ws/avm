@@ -1,9 +1,57 @@
 {
-  "generated_at": "2026-12-09T18:10:47.152739Z",
+  "generated_at": "2026-12-10T00:21:44.718349Z",
   "schema_version": 1,
   "source": "nodejs.org",
   "tool": "node",
   "versions": [
+    {
+      "artifacts": [
+        {
+          "arch": "arm64",
+          "archive_type": "tar.xz",
+          "os": "linux",
+          "sha256": "8b9e8ae6d6978656bb1d442fda53713b903d49e558ed25492a24977d8ecd0ff1",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-linux-arm64.tar.xz"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "tar.xz",
+          "os": "linux",
+          "sha256": "3c1c79809e2327abe9988179628ffac78dbbad735bd5e8a1901111cc14b07b1c",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-linux-x64.tar.xz"
+        },
+        {
+          "arch": "arm64",
+          "archive_type": "tar.gz",
+          "os": "macos",
+          "sha256": "faf720d7f3f801ddcfe60418d6534c25fadfd8fcab8fc4b5f84e2b3908b035bc",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-darwin-arm64.tar.gz"
+        },
+        {
+          "arch": "arm64",
+          "archive_type": "zip",
+          "os": "windows",
+          "sha256": "ce46412b6b91d58881fd8fa78a258e32f4c4121d8c46c6c5a04537668af6ec88",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-win-arm64.zip"
+        },
+        {
+          "arch": "x64",
+          "archive_type": "zip",
+          "os": "windows",
+          "sha256": "4461253f122e105eb952b7573c997372a4d12713caca8072d48992533adc8e78",
+          "size_bytes": null,
+          "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-win-x64.zip"
+        }
+      ],
+      "channel": "current",
+      "distribution": null,
+      "release_date": "2026-12-09",
+      "version": "27.0.0-alpha.0.3.0"
+    },
     {
       "artifacts": [
         {
