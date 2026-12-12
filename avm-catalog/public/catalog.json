@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T12:13:28.184635Z",
+  "generated_at": "2026-12-12T18:11:20.149165Z",
   "schema_version": 1,
   "tools": {
     "dotnet": {
-      "generated_at": "2026-12-12T12:10:53.785666Z",
+      "generated_at": "2026-12-12T18:08:50.458562Z",
       "schema_version": 1,
       "source": "dotnet.microsoft.com",
       "tool": "dotnet",
       "versions": []
     },
     "flutter": {
-      "generated_at": "2026-12-12T12:10:52.894370Z",
+      "generated_at": "2026-12-12T18:08:46.350646Z",
       "schema_version": 1,
       "source": "storage.googleapis.com/flutter_infra_release",
       "tool": "flutter",
@@ -7618,7 +7618,7 @@
       ]
     },
     "go": {
-      "generated_at": "2026-12-12T12:10:54.543354Z",
+      "generated_at": "2026-12-12T18:08:40.736556Z",
       "schema_version": 1,
       "source": "go.dev",
       "tool": "go",
@@ -18708,7 +18708,7 @@
       ]
     },
     "java": {
-      "generated_at": "2026-12-12T12:11:04.284743Z",
+      "generated_at": "2026-12-12T18:08:48.143471Z",
       "schema_version": 1,
       "source": "adoptium.net",
       "tool": "java",
@@ -22468,7 +22468,7 @@
       ]
     },
     "node": {
-      "generated_at": "2026-12-12T12:13:15.107075Z",
+      "generated_at": "2026-12-12T18:11:08.132572Z",
       "schema_version": 1,
       "source": "nodejs.org",
       "tool": "node",
@@ -53996,21 +53996,21 @@
       ]
     },
     "python": {
-      "generated_at": "2026-12-12T12:11:00.378938Z",
+      "generated_at": "2026-12-12T18:08:48.022771Z",
       "schema_version": 1,
       "source": "python.org",
       "tool": "python",
       "versions": []
     },
     "ruby": {
-      "generated_at": "2026-12-12T12:10:52.220858Z",
+      "generated_at": "2026-12-12T18:08:40.772037Z",
       "schema_version": 1,
       "source": "cache.ruby-lang.org",
       "tool": "ruby",
       "versions": []
     },
     "rust": {
-      "generated_at": "2026-12-12T12:11:01.836155Z",
+      "generated_at": "2026-12-12T18:08:43.580646Z",
       "schema_version": 1,
       "source": "static.rust-lang.org",
       "tool": "rust",
