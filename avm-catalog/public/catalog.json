@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T12:11:40.680960Z",
+  "generated_at": "2026-12-23T18:10:34.594872Z",
   "schema_version": 1,
   "tools": {
     "dotnet": {
-      "generated_at": "2026-12-23T12:08:45.794232Z",
+      "generated_at": "2026-12-23T18:07:06.687506Z",
       "schema_version": 1,
       "source": "dotnet.microsoft.com",
       "tool": "dotnet",
       "versions": []
     },
     "flutter": {
-      "generated_at": "2026-12-23T12:08:49.284430Z",
+      "generated_at": "2026-12-23T18:07:03.802795Z",
       "schema_version": 1,
       "source": "storage.googleapis.com/flutter_infra_release",
       "tool": "flutter",
@@ -7658,7 +7658,7 @@
       ]
     },
     "go": {
-      "generated_at": "2026-12-23T12:08:47.760045Z",
+      "generated_at": "2026-12-23T18:07:11.115668Z",
       "schema_version": 1,
       "source": "go.dev",
       "tool": "go",
@@ -18748,7 +18748,7 @@
       ]
     },
     "java": {
-      "generated_at": "2026-12-23T12:08:47.779771Z",
+      "generated_at": "2026-12-23T18:07:10.649990Z",
       "schema_version": 1,
       "source": "adoptium.net",
       "tool": "java",
@@ -22508,11 +22508,59 @@
       ]
     },
     "node": {
-      "generated_at": "2026-12-23T12:11:06.545650Z",
+      "generated_at": "2026-12-23T18:10:03.869353Z",
       "schema_version": 1,
       "source": "nodejs.org",
       "tool": "node",
       "versions": [
+        {
+          "artifacts": [
+            {
+              "arch": "arm64",
+              "archive_type": "tar.xz",
+              "os": "linux",
+              "sha256": "cd9d5e25af9b61f75696e87116ae47152a7579140ea058b5b1d51db03d1c2afa",
+              "size_bytes": null,
+              "url": "https://nodejs.org/dist/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-arm64.tar.xz"
+            },
+            {
+              "arch": "x64",
+              "archive_type": "tar.xz",
+              "os": "linux",
+              "sha256": "96b52475cacb077d556c1a9669d7b5a5bd7ca61589520df18716d47a8db9c812",
+              "size_bytes": null,
+              "url": "https://nodejs.org/dist/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-x64.tar.xz"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "tar.gz",
+              "os": "macos",
+              "sha256": "99af3f5bc6a8019ee7361f90559f7b9f6baf8a1e374640e215b4d3bc1d87a824",
+              "size_bytes": null,
+              "url": "https://nodejs.org/dist/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-darwin-arm64.tar.gz"
+            },
+            {
+              "arch": "arm64",
+              "archive_type": "zip",
+              "os": "windows",
+              "sha256": "131839611f47d3b27ea100ade583dd4465ddfe2a9979bb4b30a4e6df0ab8a0c6",
+              "size_bytes": null,
+              "url": "https://nodejs.org/dist/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-win-arm64.zip"
+            },
+            {
+              "arch": "x64",
+              "archive_type": "zip",
+              "os": "windows",
+              "sha256": "b2b63e9ac0b527fb22150db8dfee5dce3013e9ed94941694621da0857a0b04b1",
+              "size_bytes": null,
+              "url": "https://nodejs.org/dist/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-win-x64.zip"
+            }
+          ],
+          "channel": "current",
+          "distribution": null,
+          "release_date": "2026-12-23",
+          "version": "27.0.0-alpha.0.5.0"
+        },
         {
           "artifacts": [
             {
@@ -54140,21 +54188,21 @@
       ]
     },
     "python": {
-      "generated_at": "2026-12-23T12:08:48.396169Z",
+      "generated_at": "2026-12-23T18:07:11.669599Z",
       "schema_version": 1,
       "source": "python.org",
       "tool": "python",
       "versions": []
     },
     "ruby": {
-      "generated_at": "2026-12-23T12:08:49.233577Z",
+      "generated_at": "2026-12-23T18:07:06.974284Z",
       "schema_version": 1,
       "source": "cache.ruby-lang.org",
       "tool": "ruby",
       "versions": []
     },
     "rust": {
-      "generated_at": "2026-12-23T12:09:03.307974Z",
+      "generated_at": "2026-12-23T18:07:08.506971Z",
       "schema_version": 1,
       "source": "static.rust-lang.org",
       "tool": "rust",
